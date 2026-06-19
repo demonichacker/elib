@@ -1,12 +1,12 @@
-# Classtore 📚
+# Notify 🔔
 
-A modern classroom resource hub with a warm, earthy design for managing and accessing educational materials.
+A modern smart learning alerts platform with a sleek purple-themed interface for managing and accessing educational resources.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/demonichacker/classtore.git
-cd classtore
+git clone https://github.com/demonichacker/Notify.git
+cd Notify
 pnpm install
 pnpm dev
 ```
@@ -21,7 +21,7 @@ pnpm dev
 
 ## Admin Login
 
-- Email: admin@classtore.com
+- Email: admin@notify.com
 - Password: admin123
 
 ## Author

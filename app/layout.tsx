@@ -8,15 +8,15 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Classtore - Classroom Resource Hub',
-  description: 'Classroom resource hub with organized materials, notes, and educational resources.',
+  title: 'Notify - Smart Learning Alerts',
+  description: 'Smart learning alerts platform with organized materials, notes, and educational resources.',
   generator: 'v0.app',
   icons: { icon: [{ url: '/icon.svg', type: 'image/svg+xml' }] },
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [{ media: '(prefers-color-scheme: light)', color: '#f5f1e8' }, { media: '(prefers-color-scheme: dark)', color: '#2d241c' }],
+  colorScheme: 'dark',
+  themeColor: [{ media: '(prefers-color-scheme: dark)', color: '#1e1b4b' }],
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
