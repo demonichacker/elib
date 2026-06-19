@@ -1,12 +1,12 @@
-# Cloudify ☁️
+# Classtore 📚
 
-A modern cloud-based learning platform with a sleek dark-themed interface for managing and accessing educational resources.
+A modern classroom resource hub with a warm, earthy design for managing and accessing educational materials.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/demonichacker/cloudify.git
-cd cloudify
+git clone https://github.com/demonichacker/classtore.git
+cd classtore
 pnpm install
 pnpm dev
 ```
@@ -21,7 +21,7 @@ pnpm dev
 
 ## Admin Login
 
-- Email: admin@cloudify.com
+- Email: admin@classtore.com
 - Password: admin123
 
 ## Author
