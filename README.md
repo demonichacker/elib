@@ -1,27 +1,19 @@
-# Notify 🔔
+# eLib 📚
 
-A modern smart learning alerts platform with a sleek purple-themed interface for managing and accessing educational resources.
+A modern digital library platform with teal-themed interface for managing and accessing educational resources.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/demonichacker/Notify.git
-cd Notify
+git clone https://github.com/demonichacker/elib.git
+cd elib
 pnpm install
 pnpm dev
 ```
 
-## Tech Stack
-
-- Next.js 16.2
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- Lucide Icons
-
 ## Admin Login
 
-- Email: admin@notify.com
+- Email: admin@elib.io
 - Password: admin123
 
 ## Author
